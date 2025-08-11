@@ -1,0 +1,3006 @@
+/* New Callback form popup styles */
+.aptekauz-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+}
+
+.aptekauz-modal__open {
+    display: inline-flex;
+    align-items: center;
+    height: 36px;
+    padding: 0 13px;
+    font-size: 13px;
+    /*margin-bottom: 24px;*/
+    border-radius: 0;
+    border: 1px solid #008DD2;
+    background: #fff;
+    color: #008DD2;
+    transition: .3s all;
+    /*width: 230px !important;*/
+}
+
+.aptekauz-modal__open:hover {
+    background: #008DD2;
+    color: #fff;
+}
+
+.aptekauz-modal__content {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background: #f2f2f2;
+    width: 750px;
+    color: #000;
+    min-height: 471px;
+}
+
+.aptekauz-modal__close {
+    position: absolute;
+    display: inline-flex;
+    right: 7px;
+    top: 7px;
+    cursor: pointer;
+}
+
+.aptekauz-modal__head {
+    text-align: center;
+    padding: 8px;
+    border-radius: 15px;
+    background: #fff;
+    margin-bottom: 10px;
+}
+
+
+.aptekauz-modal__title {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.aptekauz-modal__address {
+    font-size: 12px;
+    color:#828EA5;
+    margin-bottom: 5px;
+}
+
+.aptekauz-modal__location {
+    font-size: 12px;
+    color: #212529;
+}
+
+.aptekauz-modal-form__wrap {
+    padding: 18px;
+    border-radius: 15px;
+    background: #fff;
+    margin-bottom: 22px;
+}
+
+.aptekauz-modal-form .modal-form__title {
+    margin-bottom: 19px;
+}
+
+.aptekauz-modal-form__input {
+    margin-bottom: 19px;
+    position: relative;
+}
+
+.aptekauz-modal-form__input label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.aptekauz-modal-form__input label span {
+    color: #FF6767;
+    font-size: 12px;
+}
+
+.aptekauz-modal-form__input input {
+    width: 240px;
+    height: 32px;
+    border: 1px solid #008DD2;
+    font-size: 14px;
+    color: #000;
+    border-radius: 32px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.aptekauz-modal-form__input input:hover, .aptekauz-modal-form__input input:focus{
+    border: 1px solid #008DD2;
+}
+
+.aptekauz-modal-form__tel>span{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 32px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #008DD2;
+    background: rgba(0, 141, 210, 0.2);
+    border-radius: 32px;
+}
+
+.aptekauz-modal-form__tel input {
+    padding-left: 70px;
+    width: 155px;
+}
+
+.aptekauz-modal-form__btn, .aptekauz-modal__btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 210px;
+    color: #fff;
+    border: none;
+    background: #008DD2;
+    transition: .4s all;
+    font-size: 18px;
+    float: right;
+    margin-right: 13px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.aptekauz-modal__btn {
+    color: #333;
+    background: rgba(0, 141, 210, 0.4);
+}
+
+
+
+.aptekauz-modal-form__btn:hover {
+    background: rgba(0, 141, 210, 0.4);
+}
+
+.aptekauz-modal__btn:hover {
+    background: #008DD2;
+}
+
+.aptekauz-modal__done {
+    padding-top: 16px;
+    display: none;
+}
+
+.aptekauz-modal__done .aptekauz-modal__title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.aptekauz-modal__info {
+    display: flex;
+    align-items: center;
+    padding: 12px 46px 12px 20px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    background: #fff;
+}
+
+.aptekauz-modal__info img {
+    width: 50px;
+    flex-shrink: 0;
+    margin-right: 20px;
+    display: block;
+
+}
+
+.aptekauz-modal__info p {
+    margin-bottom: 0;
+    font-size: 16px;
+    line-height: 100%;
+}
+
+.price-table-top {
+    font-size: 16px;
+}
+/* New Prices list for order */
+.aptekauz-new-prices {
+    border: none !important;
+    border-radius: 0;
+    margin-bottom: 40px;
+}
+
+.aptekauz-new-prices tr {
+    border-bottom: 1px solid #ddd;
+}
+
+.aptekauz-new-prices tr:hover .aptekauz-new-price-head__fav svg {
+    opacity: 1;
+}
+
+.aptekauz-new-prices tr:first-child {
+    border-top: 1px solid #ddd;
+}
+
+.aptekauz-new-prices tr:last-child {
+    border-bottom: 1px solid #ddd !important;
+}
+
+.aptekauz-new-prices tr td:nth-child(1){
+    width: 270px;
+}
+
+
+.aptekauz-new-prices td {
+    padding: 8px 0;
+}
+
+.aptekauz-new-price-head__fav {
+    display: inline-flex;
+    margin-right: 10px;
+}
+
+.aptekauz-new-price-head__avail {
+    padding: 0 7px;
+    width: 100px;
+    line-height: 120%;
+}
+
+.aptekauz-new-price-head__fav svg {
+    width: 15px;
+    height: 15px;
+    color: #ccc;
+    opacity: 0;
+    transition: .2s all;
+}
+
+.aptekauz-new-price-head__fav.active svg {
+    color: #ff3939;
+    fill: #FF3939;
+}
+
+.aptekauz-new-prices__price {
+    width: 190px;
+    padding: 0 10px;
+    display: inline-block;
+}
+
+.aptekauz-new-prices__price.delivery {
+    width: 195px;
+    padding-right: 0;
+}
+
+.aptekauz-new-prices__price.delivery .aptekauz-new-price-head__btn {
+    background: #ABD2E5;
+}
+
+.aptekauz-new-prices__value {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 3px;
+    font-weight: 600;
+}
+
+.aptekauz-new-prices__value small {
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.aptekauz-new-prices__price .aptekauz-new-price-head__btn {
+    width: 100%;
+    justify-content: center;
+    display: inline-flex;
+    align-items: center;
+    font-size: 16px;
+    background: #B8D88A;
+}
+
+.aptekauz-new-prices td:last-child {
+    text-align: right;
+}
+
+
+
+
+
+
+
+@media (max-width: 767.98px) {
+
+    .aptekauz-modal__open {
+
+        width: 100% !important;
+        justify-content: center;
+    }
+
+    .aptekauz-modal__content {
+        width: 95%;
+    }
+
+    .aptekauz-modal__head .aptekauz-modal__title {
+        padding: 0 30px;
+    }
+
+    .aptekauz-modal__done .aptekauz-modal__title {
+        margin-bottom: 20px;
+    }
+
+    .aptekauz-modal__info {
+        padding: 15px 10px;
+        margin-bottom: 20px;
+    }
+
+    .aptekauz-modal__info img {
+        width: 30px;
+        margin-right: 10px;
+    }
+
+    .aptekauz-modal__btn, .aptekauz-modal-form__btn {
+        float: none;
+        display: flex;
+        margin: 0 auto;
+    }
+
+    .aptekauz-modal-form__btn {
+        margin-bottom: 20px;
+    }
+}
+
+
+
+/* callback modal styles end */
+@media only screen and (max-width : 1200px) {
+    .item-inside {
+        height: auto;
+    }
+    .vacancy-text-block h4 {
+        margin-bottom: 7px;
+        font-size: 16px;
+    }
+    .special-logo {
+        width: 100%;
+        height: 200px;
+        display: block;
+        border: 3px solid white;
+        background: #13629a;
+        margin-top: -180%;
+        border-radius: 5px;
+        text-align: center;
+    }
+    .special-slogan {
+        margin-top: -50%;
+        padding: 10px;
+    }
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width : 992px) {
+    p.special-title {
+        margin-top: 15px;
+        font-size: 22px;
+        border-bottom: 2px solid #008dd2;
+        padding-bottom: 10px;
+        width: 50%;
+        font-weight: 600;
+        color: #008dd2;
+        text-transform: uppercase;
+    }
+    .item-img {
+        height: auto;
+        background-color: #fff;
+        border-radius: 5px;
+        position: relative;
+        padding: 20px;
+        display: block;
+    }
+    .special-logo {
+        width: 30%;
+        height: 200px;
+        display: block;
+        border: 3px solid white;
+        background: #13629a;
+        margin-top: 0%;
+        border-radius: 5px;
+        text-align: center;
+    }
+    .special-slogan {
+        margin-top: -60%;
+        padding: 10px;
+    }
+    .item-name {
+
+        min-height: 40px;
+        padding-top: 10px;
+    }
+    .footer-content-in .footer-contacts {
+        margin-bottom: 20px;
+    }
+        .item-box.all-height.item-box-small-heither img {
+            width: 62%;
+            height: 100%;
+            max-height: none;
+        }
+        .item-box.all-height {
+            border: 0px solid red;
+            border-radius: 6px;
+            /* height: 600px; */
+            text-align: center;
+        }
+
+
+}
+@media only screen and (max-width : 1200px) {
+    .image-vertical {
+        max-width: 100px;
+    }
+    .image-vertical-services{
+        vertical-align: middle;
+        max-height: 180px;
+        max-width: 175px;
+    }
+}
+@media only screen and (max-width : 767px) {
+    header#topNav {
+        padding: 5px 0;
+    }
+    .nav-tabs.nav-fill.z_tab li{
+        float: none;
+    }
+    .nav-tabs.nav-fill.z_tab{
+        webkit-column-count: 1;
+        -moz-column-count: 1;
+         column-count: 1;
+    }
+    .massper{
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    .special-image-responsive{
+        width: auto;
+    }
+    .vacancy-icon-sp{
+        display: none;
+    }
+    .item-inside-list, .view-checker{
+        display:none;
+    }
+    .bx-yandex-view-layout{
+        overflow: auto;
+    }
+    .special-slogan {
+        margin-top: 0%;
+        padding: 10px;
+    }
+    .special-logo {
+        width: 100%;
+        height: 200px;
+        display: block;
+        border: 3px solid white;
+        background: #fff;
+        margin-top: 0%;
+        border-radius: 5px;
+        text-align: center;
+    }
+    .special-slogan {
+        margin-top: 0%;
+        color: gray;
+        padding: 10px;
+        font-size: 16px;
+        line-height: 25px;
+    }
+}
+/* Small Devices, Tablets */
+@media only screen and (max-width : 768px) {
+
+    .medtxt .medrj{
+        overflow: auto;
+    }
+    .medtxt .medrj a:not([class]){
+        float: none;
+    }
+    .comp-image-wrapper {
+        border: 1px solid #efebeb;
+        width: 150px;
+        height: 100px;
+        display: inline-block;
+        /* z-index: 10000; */
+        /* position: relative; */
+        overflow: hidden;
+    }
+    .item-box {
+        background: #fff;
+        overflow: hidden;
+        margin: 0px 0;
+        position: relative;
+        -webkit-border-radius: 6px;
+        -moz-border-radius: 6px;
+        border-radius: 6px;
+        min-height: 265px;
+        height: auto;
+        border: 1px solid #efefef;
+    }
+    .pharm_tags_cols{
+        column-count: 2;
+        -webkit-column-count:2;
+        -moz-column-count: 2;
+    }
+    .top-banner-img img{
+        width: 100%;
+        height: auto;
+    }
+    .topics-question ul li::after{
+        content: none;
+    }
+    .image-wrapper .img-responsive{
+        width: 100%;
+    }
+    div.tabs div.tab-content{
+        padding: 0px;
+    }
+    div.tabs{
+        margin: 10px 0;
+    }
+    .marginazer {
+        margin-top: 20px;
+    }
+    .index-desc-block h1 {
+        margin: 0 0 0;
+        font-size: 20px;
+        line-height: 24px;
+    }
+    h3.page-header {
+        font-size: 18px;
+    }
+    .fa-plus-square-o:before{
+        font-size: 25px!important;
+    }
+    .fa-minus-square-o:before{
+        font-size: 25px!important;
+    }
+    .fullwidthbanner-container1 {
+        padding: 10px 0px;
+    }
+    .element-organization {
+        color: #706e6c;
+        text-align: center;
+    }
+    .doctor-wrapper{
+        width: 50%;
+    }
+    .full-diver {
+        display: inline-block;
+        float: none;
+    }
+    #services{
+        text-align: left;
+    }
+    .doctor-wrapper {
+        height: auto;
+    }
+    .element-second-block {
+        padding-left: 0px;
+    }
+    .element-catalog h2 {
+        color: #706e6c;
+        margin-bottom: 20px;
+        font-size: 20px;
+        line-height: 28px;
+    }
+    .static-properties {
+        padding-left: 0px;
+    }
+    .elem-icons:before {
+        top: -15px;
+    }
+    .static-properties li span {
+        word-break: break-word;
+    }
+    .element-catalog h4 a {
+        vertical-align: top;
+    }
+    .sorted_meds{
+        width: 50%;
+    }
+    .item-box {
+        margin-bottom: 20px;
+    }
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width : 480px) {
+    .col-xss-12.col-xs-6.col-sm-6.col-md-6.img-wrapper {
+        margin: 5px;
+    }
+    p.special-title {
+        margin-top: 15px;
+        font-size: 22px;
+        border-bottom: 2px solid #008dd2;
+        padding-bottom: 10px;
+        width: 50%;
+        font-weight: 600;
+        color: #008dd2;
+        text-transform: uppercase;
+        margin-bottom: 25px;
+    }
+    p.special-title {
+        margin-top: 15px;
+        font-size: 22px;
+        border-bottom: 2px solid #008dd2;
+        padding-bottom: 10px;
+        width: 100%;
+        font-weight: 600;
+        color: #008dd2;
+        text-transform: uppercase;
+    }
+    .meditem.apt {
+        text-align: center;
+        display: block;
+        border: 1px solid #dad7d7;
+        padding: 28px;
+        justify-content: space-between;
+        border-top: 0;
+    }
+    .medtxt .medrj p{
+        display: none;
+    }
+    .meditem.apt .medlogo {
+        flex: none;
+        max-width: 100%;
+        display: block;
+        text-align: center;
+    }
+    .meditem.apt .medtxt {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-right: 0;
+    }
+    .about_company {
+        padding-bottom: 0px;
+        border-left: 0px solid #eae8e8;
+        border-bottom: 0px solid #eae8e8;
+        padding-left: 0px;
+        margin-top: 26px;
+    }
+    .searchForm{
+        padding-top: 5px;
+        padding-bottom:10px;
+    }
+    .row_custom{
+        display: block;
+        float: right;
+        margin-right: -15px;
+        margin-left: -15px;
+    }
+    .preview-text{
+        display: none;
+    }
+    .vacitem.cur {
+        border-color: #4bafe0;
+        background: #f7fcff;
+        padding: 5px;
+    }
+    .vacitem.cur {
+        padding: 5px;
+    }
+    .vacitem {
+        border-width: 1px;
+        border-style: solid;
+        border-color: lightgray;
+        align-items: center;
+        justify-content: space-between;
+        overflow: hidden;
+        height: auto;
+        border-top: 0;
+        border-left: 0;
+        border-right: 0;
+        padding: 10px 0;
+    }
+    .vacitem-first-child {
+        border-top: 1px solid lightgray;
+    }
+    .doctor-wrapper{
+        width: 100%;
+    }
+    .img-wrapper {
+        /*width: 100%;*/
+        margin-bottom: 10px;
+    }
+    .sorted_meds{
+        width: 50%;
+    }
+    .top-banner-img img{
+        width: 100%;
+    }
+    .pharm_tags_cols{
+        column-count: 1;
+        -webkit-column-count:1;
+        -moz-column-count: 1;
+    }
+
+}
+
+/* Custom, iPhone Retina */
+@media only screen and (max-width : 400px) {
+    .aptekauz-new-prices__value {
+        font-size: 13px;
+    }
+
+}
+
+.panel-h2 {
+    margin-bottom: 20px;
+}
+.panel h3 {
+    margin: 15px 0;
+    font-size: 20px;
+}
+.static-properties td h3 {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+.aptekauz-product-anchors {
+    -webkit-column-count: 2;
+    column-count: 2;
+    margin: 30px 0;
+}
+@media (max-width: 768.98px) {
+    .aptekauz-product-anchors {
+        -webkit-column-count: 1;
+        column-count: 1;
+    }
+    .static-properties td h3 {
+        font-size: 14px;
+        margin-bottom: 0;
+        font-weight: 600;
+    }
+}
+
+.aptekauz-goods-main__tags {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    padding: 0 15px;
+}
+.aptekauz-goods-main__tags a,
+.aptekauz-goods-main__tags span {
+    padding: 4px 12px;
+    border-radius: 16px;
+    background-color: rgba(0, 0, 0, 0.04);
+    color: #000;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    font-size: 13px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    cursor: pointer;
+}
+.aptekauz-goods-main__tags a:hover,
+.aptekauz-goods-main__tags span:hover {
+    background-color: rgba(0, 0, 0, 0.08);
+    text-decoration: none;
+}
+.aptekauz-goods-main__tags a svg,
+.aptekauz-goods-main__tags span svg {
+    width: 16px;
+}
+.aptekauz-goods-main__tags .hide-more {
+    display: none;
+}
+
+@media (max-width: 768.98px) {
+    .aptekauz-goods-main__tags {
+        -ms-flex-wrap: nowrap !important;
+        flex-wrap: nowrap !important;
+        max-width: 100%;
+        overflow: auto;
+    }
+    .aptekauz-goods-main__tags::-webkit-scrollbar {
+        display: none;
+    }
+    .aptekauz-goods-main__tags a {
+        -ms-flex-negative: 0;
+        flex-shrink: 0;
+    }
+    .aptekauz-goods-main__tags .show-more {
+        display: none;
+    }
+}
+
+/* Проблема в меню Apteka.uz в небольших экранах */
+header#topNav nav ul.nav-main ul.dropdown-menu>li>a {
+    padding-left: 20px;
+    padding-right: 12px;
+}
+
+header#topNav nav ul.nav-main ul.dropdown-menu>li {
+    position: relative;
+}
+
+header#topNav nav ul.nav-main .dropdown-submenu>a:after {
+    float: left;
+    position: absolute;
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-left-color: transparent;
+    border-right-color: #ccc;
+    border-width: 5px 5px 5px 0px;
+    margin-top: 0;
+}
+
+header#topNav nav ul.nav-main .dropdown-submenu>.dropdown-menu {
+    left: auto;
+    right: 100%;
+}
+
+footer .h3_style, .footer-columns .h3_style {
+    margin-bottom: 15px;
+}
+
+footer aside ul.nav-list li a, .footer-columns ul.nav-list li a {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.footer-links .h3_style i{
+    display: none;
+}
+
+.footer-columns {
+    display: flex;
+    margin: 30px 0;
+}
+
+.footer-columns .footer-col-2 {
+    width: 16.6666%;
+}
+
+.footer-columns .footer-col-2 .footer-links {
+    width: 100%;
+}
+
+@media (max-width: 999.98px) {
+
+    .footer-links {
+        width: 100%;
+        display: block;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .footer-content-in {
+        display: block;
+    }
+
+    .footer-contacts, .footer-about{
+        width: 50%;
+    }
+
+
+
+    .footer-links .h3_style i {
+        display: inline-block;
+        margin-right: 5px;
+        transform: translateY(-1px);
+    }
+
+    .footer-links .h3_style {
+        cursor: pointer;
+    }
+
+    .footer-content-in {
+        border-bottom: 1px solid #676767;
+        padding-bottom: 10px;
+    }
+
+    .footer-links .nav-list {
+        display: none;
+    }
+
+    .footer-links.custom-aside .fl_cslist{
+        margin-bottom: 10px;
+    }
+
+    .footer-links.custom-aside br {
+        display: none;
+    }
+
+    .aptekauz-disc {
+        margin-top: 30px;
+    }
+
+    .footer-columns {
+        display: block;
+    }
+
+    .footer-columns .footer-col-2 {
+        width: 100%;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    @media (max-width: 767.98px) {
+        .footer-contacts, .footer-about{
+            width: 100%;
+        }
+    }
+}
+
+/* Редизайн футера Apteka.uz */
+footer .h3_style, .footer-columns .h3_style {
+    margin-bottom: 15px;
+}
+
+footer aside ul.nav-list li a, .footer-columns ul.nav-list li a {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.footer-columns .nav > li > a:focus,
+.footer-columns .nav > li > a:hover {
+    background: none;
+}
+
+.footer-links .h3_style i{
+    display: none;
+}
+
+.footer-columns {
+    display: flex;
+    margin: 30px 0;
+}
+
+.footer-columns .footer-col-2 {
+    width: 16.6666%;
+}
+
+.footer-columns .footer-col-2 .footer-links {
+    width: 100%;
+}
+
+@media (max-width: 999.98px) {
+
+    .footer-links {
+        width: 100%;
+        display: block;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .footer-content-in {
+        display: block;
+    }
+
+    .footer-contacts, .footer-about{
+        width: 50%;
+    }
+
+
+
+    .footer-links .h3_style i {
+        display: inline-block;
+        margin-right: 5px;
+        transform: translateY(-1px);
+    }
+
+    .footer-links .h3_style {
+        cursor: pointer;
+    }
+
+    .footer-content-in {
+        border-bottom: 1px solid #676767;
+        padding-bottom: 10px;
+    }
+
+    .footer-links .nav-list {
+        display: none;
+    }
+
+    .footer-links.custom-aside .fl_cslist{
+        margin-bottom: 10px;
+    }
+
+    .footer-links.custom-aside br {
+        display: none;
+    }
+
+    .aptekauz-disc {
+        margin-top: 30px;
+    }
+
+    .footer-columns {
+        display: block;
+    }
+
+    .footer-columns .footer-col-2 {
+        width: 100%;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    @media (max-width: 767.98px) {
+        .footer-contacts, .footer-about{
+            width: 100%;
+        }
+    }
+}
+
+/* 5.2. Другие формы препарата */
+.aptekauz-other-forms {
+    border-top: 1px solid #d3d3d3;
+    margin-top: 20px;
+}
+
+
+.aptekauz-other-forms .btn-price>span {
+    font-weight: 700;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.aptekauz-other-forms .btn-price>span>span {
+    font-weight: 400
+}
+@media (max-width: 576px) {
+    .aptekauz-other-forms {
+        margin-bottom: 20px;
+    }
+
+    .aptekauz-other-forms .medblockitems {
+
+        width: 100%;
+        margin: 0;
+    }
+
+    .aptekauz-other-forms .medblockitems:last-child {
+        margin-bottom:  20px;
+    }
+
+    .aptekauz-other-forms .medblockitems.list {
+        height: auto;
+    }
+
+    .aptekauz-other-forms .medblockitems.list.prep .link-height-section-list-medicine {
+        display: flex;
+        min-width: 134px;
+        width: 20%;
+        max-width: 20%;
+    }
+
+    .aptekauz-other-forms .h3 {
+        margin-bottom: 20px;
+    }
+}
+
+/* Карточка клиник в Apteka.uz */
+.aptekauz-kliniki h1 {
+    font-size: 35px;
+    margin-bottom: 20px;
+    margin-top: 5px;
+    color: #2E363F;
+    line-height: 42px;
+}
+.aptekauz-kliniki .fz30 {
+    font-size: 30px;
+    line-height: 35px;
+}
+.aptekauz-kliniki h2 {
+    font-size: 24px !important;
+    font-weight: bold;
+    line-height: 120%;
+    margin-bottom: 20px !important;
+    color: #706e6c;
+}
+.aptekauz-kliniki h3 {
+    font-size: 20px !important;
+    font-weight: bold;
+    line-height: 120%;
+    margin-bottom: 20px !important;
+    color: #706e6c;
+}
+.aptekauz-kliniki__location {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 10px;
+    position: relative;
+}
+.aptekauz-kliniki__location img {
+    width: 15px;
+    margin-right: 5px;
+}
+.aptekauz-kliniki__location p {
+    margin-bottom: 0;
+    max-width: 65%;
+    line-height: 120%;
+}
+.aptekauz-kliniki__location span {
+    margin-left: 20px;
+    border-bottom: 1px dotted transparent;
+    line-height: 120%;
+    display: block;
+    position: relative;
+    cursor: pointer;
+}
+.aptekauz-kliniki__location span::before {
+    position: absolute;
+    content: '•';
+    display: block;
+    -webkit-transform: translateX(-8px);
+    transform: translateX(-8px);
+}
+.aptekauz-kliniki__location-popup {
+    font-weight: 500;
+    font-size: 14px;
+    color: #2e363f;
+    padding: 15px;
+    width: 300px;
+    background: #fff;
+    -webkit-box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.16);
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.16);
+    border-radius: 8px;
+    z-index: 3;
+    position: absolute;
+    top: 100%;
+    right: 30px;
+    min-height: 150px;
+    display: none;
+}
+.aptekauz-kliniki__location-popup ul,
+.aptekauz-kliniki__location-popup li {
+    display: block;
+    padding: 0;
+}
+.aptekauz-kliniki__location .open {
+    color: green;
+    border-color: green;
+}
+.aptekauz-kliniki__location .close {
+    color: red;
+    border-color: red;
+}
+.aptekauz-kliniki__address {
+    color: #2e363f;
+    font-size: 13px;
+}
+.aptekauz-kliniki__btns {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+.aptekauz-kliniki__btns a {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    width: 202px;
+    height: 50px;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    background: #008dd2;
+    color: #fff;
+    font-weight: 700;
+    border: 2px solid #008dd2;
+}
+.aptekauz-kliniki__btns a img {
+    width: 15px;
+    margin-right: 10px;
+}
+.aptekauz-kliniki__btns a:hover {
+    text-decoration: none;
+    border-color: #009FC8;
+    background: #009FC8;
+}
+.aptekauz-kliniki__btns .white {
+    margin-right: 10px;
+    background: #fff;
+    color: #008dd2;
+}
+.aptekauz-kliniki__btns .white:hover {
+    color: #009FC8;
+    border-color: #009FC8;
+    background: transparent;
+}
+.aptekauz-kliniki__info {
+    margin: 30px 0 10px;
+    color: #2e363f;
+}
+.aptekauz-kliniki__follow div {
+    margin-bottom: 10px;
+    color: #2e363f;
+}
+.aptekauz-kliniki__follow ul {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    margin: 0px 0 20px 0;
+    padding: 0;
+}
+.aptekauz-kliniki__follow ul li {
+    margin-right: 10px;
+    display: block;
+    padding: 0;
+}
+.aptekauz-kliniki__follow ul li img {
+    width: 30px;
+}
+.aptekauz-kliniki-card {
+    margin-top: 20px;
+}
+.aptekauz-kliniki-card-prices {
+    padding-right: 30px;
+    margin-bottom: 30px;
+    color: #2e363f;
+}
+.aptekauz-kliniki-card-prices-title {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+.aptekauz-kliniki-card-prices-title div {
+    font-size: 16px;
+    font-weight: bold;
+}
+.aptekauz-kliniki-card-prices-title a {
+    text-transform: uppercase;
+    background-color: #0070c0;
+    color: #fff;
+    font-weight: bold;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    height: 40px;
+    width: 200px;
+    border-radius: 5px;
+    margin-left: 20px;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+}
+.aptekauz-kliniki-card-prices-title a:hover {
+    background-color: #136fa9;
+    text-decoration: none;
+}
+.aptekauz-kliniki-card-prices-list {
+    border-bottom: 1px solid #ccc;
+    padding: 0 0 10px 0;
+    display: block;
+    margin-bottom: 15px;
+}
+.aptekauz-kliniki-card-prices-list li {
+    max-width: 400px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding: 10px 0;
+    color: #2e363f;
+}
+.aptekauz-kliniki-card-prices-list li .prices {
+    font-weight: bold;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    margin-left: 10px;
+}
+.aptekauz-kliniki-card-flex {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.aptekauz-kliniki-card-flex .aptekauz-kliniki-card__title {
+    margin: 0 !important;
+}
+.aptekauz-kliniki-card-flex .back-to-klinik {
+    margin-right: 24px;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+}
+.aptekauz-kliniki-card__title {
+    margin-bottom: 20px !important;
+}
+.aptekauz-kliniki-card__item {
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    padding: 20px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    margin-bottom: 15px;
+    color: #2e363f;
+}
+.aptekauz-kliniki-card__item-left {
+    width: 75%;
+    padding-right: 25px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+.aptekauz-kliniki-card__item-right {
+    width: 25%;
+}
+.aptekauz-kliniki-card__item-img {
+    width: 110px;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    margin-right: 20px;
+    text-align: center;
+}
+.aptekauz-kliniki-card__item-img img {
+    width: 110px;
+    height: 110px;
+    border-radius: 20px;
+    -o-object-fit: cover;
+    object-fit: cover;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+.aptekauz-kliniki-card__item-img .logrv {
+    margin-bottom: 0;
+}
+.aptekauz-kliniki-card__item-info__pos {
+    font-size: 13px;
+}
+.aptekauz-kliniki-card__item-info__name {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.aptekauz-kliniki-card__item-info__exp {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.aptekauz-kliniki-card__item-info__price {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    background: #f4f6f7;
+    border: 1px solid #e8eaeb;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    border-radius: 5px;
+    position: relative;
+    height: 41px;
+    padding: 0 11px 0 16px;
+    margin-top: 15px;
+}
+.aptekauz-kliniki-card__item-info__price span {
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 5px;
+}
+.aptekauz-kliniki-card__item-info__price::after {
+    background: url(round_triangle_price.svg) no-repeat 50%;
+    content: "";
+    display: block;
+    height: 41px;
+    position: absolute;
+    right: -13px;
+    top: -1px;
+    width: 20px;
+}
+.aptekauz-kliniki-card__item-time {
+    margin-bottom: 50px;
+}
+.aptekauz-kliniki-card__item-time div {
+    margin-bottom: 5px;
+}
+.aptekauz-kliniki-card__item-time ul {
+    display: block;
+    padding: 0;
+}
+.aptekauz-kliniki-card__item-time ul li {
+    display: block;
+}
+.aptekauz-kliniki-prices {
+    margin-top: 30px;
+}
+.aptekauz-kliniki-prices__title {
+    color: #2e363f;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.aptekauz-kliniki-prices ul {
+    display: block;
+    padding: 0;
+}
+.aptekauz-kliniki-prices ul li {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding: 15px 0;
+    color: #2e363f;
+    border-bottom: 1px solid #ccc;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+.aptekauz-kliniki-prices ul li .price {
+    font-weight: bold;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+}
+.aptekauz-kliniki-info {
+    margin: 40px 0;
+}
+.aptekauz-kliniki-info__title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #2e363f;
+}
+.aptekauz-kliniki-info__text {
+    color: #2e363f;
+}
+.aptekauz-kliniki .back-to-klinik {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    font-size: 16px;
+    background: red;
+    width: 242px;
+    height: 50px;
+    border: 1px solid #c7d3d9;
+    -webkit-box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.07);
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.07);
+    background: #fff;
+    color: #181d21;
+    border-radius: 5px;
+    position: relative;
+    -webkit-transition: .2s all;
+    transition: .2s all;
+}
+.aptekauz-kliniki .back-to-klinik:hover {
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    text-decoration: none;
+}
+.aptekauz-kliniki .back-to-klinik svg {
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    left: 20px;
+}
+.aptekauz-kliniki .show-all {
+    text-align: center;
+    margin-top: 20px;
+}
+.aptekauz-kliniki .show-all a {
+    display: inline-block;
+    background-color: #e5f2f9;
+    color: #0070c0;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1.15px;
+    font-weight: 500;
+    padding: 10px;
+    border-radius: 4px;
+}
+.aptekauz-kliniki .show-all a:hover {
+    background-color: #d1e8f4;
+    text-decoration: none;
+}
+.aptekauz-kliniki .show-more-doctors {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    margin-bottom: 100px;
+}
+.aptekauz-kliniki .show-more-doctors__btn {
+    height: 50px;
+    width: 210px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    background: #e5f2f9;
+    color: #0070c0;
+    border: 1px solid #0070c0;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+}
+.aptekauz-kliniki .show-more-doctors__btn:hover {
+    background-color: #d0e8f4;
+    text-decoration: none;
+}
+.aptekauz-kliniki .askaron-reviews-new h3 {
+    font-family: 'Open Sans';
+}
+.aptekauz-kliniki .bx-yandex-map,
+.aptekauz-kliniki .bx-yandex-view-map {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: end;
+    -ms-flex-pack: end;
+    justify-content: flex-end;
+    margin: 0;
+}
+@media (max-width: 768.98px) {
+    .aptekauz-kliniki {
+        text-align: left;
+        margin-top: -20px;
+    }
+    .aptekauz-kliniki__main {
+        position: relative;
+        padding-bottom: 100px !important;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+    }
+    .aptekauz-kliniki__main .aptekauz-kliniki__btns {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    }
+    .aptekauz-kliniki__main .aptekauz-kliniki__btns a {
+        width: 100%;
+    }
+    .aptekauz-kliniki__main .aptekauz-kliniki__btns .white {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    .aptekauz-kliniki__main .col-md-12,
+    .aptekauz-kliniki__main .col-md-9,
+    .aptekauz-kliniki__main .col-9 {
+        position: static;
+    }
+    .aptekauz-kliniki h1 {
+        font-size: 25px;
+        line-height: 30px;
+    }
+    .aptekauz-kliniki .fz30 {
+        font-size: 22px;
+        line-height: 26px;
+    }
+    .aptekauz-kliniki__location {
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    }
+    .aptekauz-kliniki__location p {
+        max-width: 80%;
+    }
+    .aptekauz-kliniki__location span {
+        margin-top: 10px;
+    }
+    .aptekauz-kliniki__location-popup {
+        width: 250px;
+    }
+    .aptekauz-kliniki-card-prices {
+        padding-right: 0;
+    }
+    .aptekauz-kliniki-card-prices-title a {
+        font-size: 12px;
+        height: 30px;
+        width: 150px;
+    }
+    .aptekauz-kliniki-card-flex {
+        display: block;
+        margin-top: 30px;
+    }
+    .aptekauz-kliniki-card-flex .back-to-klinik {
+        margin-bottom: 10px;
+        margin-right: 0;
+        width: 100%;
+    }
+    .aptekauz-kliniki-card .nopadding-right {
+        padding-left: 0 !important;
+    }
+    .aptekauz-kliniki-card__item {
+        display: block;
+        padding: 15px;
+    }
+    .aptekauz-kliniki-card__item-left,
+    .aptekauz-kliniki-card__item-right {
+        width: 100%;
+    }
+    .aptekauz-kliniki-card__item-img {
+        width: 90px;
+    }
+    .aptekauz-kliniki-card__item-img img {
+        width: 90px;
+        height: 90px;
+    }
+    .aptekauz-kliniki-card__item-img .ratingblock {
+        font-size: 10px;
+    }
+    .aptekauz-kliniki-card__item-info__pos {
+        font-size: 12px;
+        line-height: 16px;
+    }
+    .aptekauz-kliniki-card__item-info__name {
+        font-size: 20px;
+    }
+    .aptekauz-kliniki-card__item-info__exp {
+        font-size: 14px;
+        line-height: 18px;
+    }
+    .aptekauz-kliniki-card__item-time {
+        margin: 15px 0 20px;
+    }
+    .aptekauz-kliniki-card__item-right .aptekauz-kliniki__btns {
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+    }
+    .aptekauz-kliniki-prices h2 {
+        margin-bottom: 10px !important;
+    }
+    .aptekauz-kliniki .show-more-doctors {
+        margin-bottom: 50px;
+    }
+    .aptekauz-kliniki .show-more-doctors .back-to-klinik svg {
+        left: 10px;
+    }
+    .aptekauz-kliniki .show-more-doctors a {
+        width: 49%;
+    }
+    .yandex-mobi {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 99999;
+        background: rgba(0, 0, 0, 0.75);
+        display: none;
+    }
+    .yandex-mobi .bx-yandex-view-layout {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        -webkit-transform: translate(-50%, -50%);
+        transform: translate(-50%, -50%);
+    }
+}
+
+.aptekauz-kliniki h1 {
+    font-size: 35px;
+    margin-bottom: 20px;
+    margin-top: 5px;
+    color: #2E363F;
+    line-height: 42px;
+}
+.aptekauz-kliniki .fz30 {
+    font-size: 30px;
+    line-height: 35px;
+}
+.aptekauz-kliniki h2 {
+    font-size: 24px !important;
+    font-weight: bold;
+    line-height: 120%;
+    margin-bottom: 20px !important;
+    color: #706e6c;
+}
+.aptekauz-kliniki h3 {
+    font-size: 20px !important;
+    font-weight: bold;
+    line-height: 120%;
+    margin-bottom: 20px !important;
+    color: #706e6c;
+}
+.aptekauz-kliniki__location {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 10px;
+    position: relative;
+}
+.aptekauz-kliniki__location img {
+    width: 15px;
+    margin-right: 5px;
+}
+.aptekauz-kliniki__location p {
+    margin-bottom: 0;
+    max-width: 65%;
+    line-height: 120%;
+}
+.aptekauz-kliniki__location span {
+    margin-left: 20px;
+    border-bottom: 1px dotted transparent;
+    line-height: 120%;
+    display: block;
+    position: relative;
+    cursor: pointer;
+}
+.aptekauz-kliniki__location span::before {
+    position: absolute;
+    content: '•';
+    display: block;
+    -webkit-transform: translateX(-8px);
+    transform: translateX(-8px);
+}
+.aptekauz-kliniki__location-popup {
+    font-weight: 500;
+    font-size: 14px;
+    color: #2e363f;
+    padding: 15px;
+    width: 300px;
+    background: #fff;
+    -webkit-box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.16);
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.16);
+    border-radius: 8px;
+    z-index: 3;
+    position: absolute;
+    top: 100%;
+    right: 30px;
+    min-height: 150px;
+    display: none;
+}
+.aptekauz-kliniki__location-popup ul,
+.aptekauz-kliniki__location-popup li {
+    display: block;
+    padding: 0;
+}
+.aptekauz-kliniki__location .open {
+    color: green;
+    border-color: green;
+}
+.aptekauz-kliniki__location .close {
+    color: red;
+    border-color: red;
+}
+.aptekauz-kliniki__address {
+    color: #2e363f;
+    font-size: 13px;
+}
+.aptekauz-kliniki__btns {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+.aptekauz-kliniki__btns a {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    width: 202px;
+    height: 50px;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    background: #008dd2;
+    color: #fff;
+    font-weight: 700;
+    border: 2px solid #008dd2;
+}
+.aptekauz-kliniki__btns a img {
+    width: 15px;
+    margin-right: 10px;
+}
+.aptekauz-kliniki__btns a:hover {
+    text-decoration: none;
+    border-color: #009FC8;
+    background: #009FC8;
+}
+.aptekauz-kliniki__btns .white {
+    margin-right: 10px;
+    background: #fff;
+    color: #008dd2;
+}
+.aptekauz-kliniki__btns .white:hover {
+    color: #009FC8;
+    border-color: #009FC8;
+    background: transparent;
+}
+.aptekauz-kliniki__info {
+    margin: 30px 0 10px;
+    color: #2e363f;
+}
+.aptekauz-kliniki__follow div {
+    margin-bottom: 10px;
+    color: #2e363f;
+}
+.aptekauz-kliniki__follow ul {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    margin: 0px 0 20px 0;
+    padding: 0;
+}
+.aptekauz-kliniki__follow ul li {
+    margin-right: 10px;
+    display: block;
+    padding: 0;
+}
+.aptekauz-kliniki__follow ul li img {
+    width: 30px;
+}
+.aptekauz-kliniki-card {
+    margin-top: 20px;
+}
+.aptekauz-kliniki-card-prices {
+    padding-right: 30px;
+    margin-bottom: 30px;
+    color: #2e363f;
+}
+.aptekauz-kliniki-card-prices-title {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+.aptekauz-kliniki-card-prices-title div {
+    font-size: 16px;
+    font-weight: bold;
+}
+.aptekauz-kliniki-card-prices-title a {
+    text-transform: uppercase;
+    background-color: #0070c0;
+    color: #fff;
+    font-weight: bold;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    height: 40px;
+    width: 200px;
+    border-radius: 5px;
+    margin-left: 20px;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+}
+.aptekauz-kliniki-card-prices-title a:hover {
+    background-color: #136fa9;
+    text-decoration: none;
+}
+.aptekauz-kliniki-card-prices-list {
+    border-bottom: 1px solid #ccc;
+    padding: 0 0 10px 0;
+    display: block;
+    margin-bottom: 15px;
+}
+.aptekauz-kliniki-card-prices-list li {
+    max-width: 400px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding: 10px 0;
+    color: #2e363f;
+}
+.aptekauz-kliniki-card-prices-list li .prices {
+    font-weight: bold;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    margin-left: 10px;
+}
+.aptekauz-kliniki-card-flex {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.aptekauz-kliniki-card-flex .aptekauz-kliniki-card__title {
+    margin: 0 !important;
+}
+.aptekauz-kliniki-card-flex .back-to-klinik {
+    margin-right: 24px;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+}
+.aptekauz-kliniki-card__title {
+    margin-bottom: 20px !important;
+}
+.aptekauz-kliniki-card__item {
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    padding: 20px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    margin-bottom: 15px;
+    color: #2e363f;
+}
+.aptekauz-kliniki-card__item-left {
+    width: 75%;
+    padding-right: 25px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+.aptekauz-kliniki-card__item-right {
+    width: 25%;
+}
+.aptekauz-kliniki-card__item-img {
+    width: 110px;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    margin-right: 20px;
+    text-align: center;
+}
+.aptekauz-kliniki-card__item-img img {
+    width: 110px;
+    height: 110px;
+    border-radius: 20px;
+    -o-object-fit: cover;
+    object-fit: cover;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+.aptekauz-kliniki-card__item-img .logrv {
+    margin-bottom: 0;
+}
+.aptekauz-kliniki-card__item-info__pos {
+    font-size: 13px;
+}
+.aptekauz-kliniki-card__item-info__name {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.aptekauz-kliniki-card__item-info__exp {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.aptekauz-kliniki-card__item-info__price {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    background: #f4f6f7;
+    border: 1px solid #e8eaeb;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    border-radius: 5px;
+    position: relative;
+    height: 41px;
+    padding: 0 11px 0 16px;
+    margin-top: 15px;
+}
+.aptekauz-kliniki-card__item-info__price span {
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 5px;
+}
+.aptekauz-kliniki-card__item-info__price::after {
+    background: url(round_triangle_price.svg) no-repeat 50%;
+    content: "";
+    display: block;
+    height: 41px;
+    position: absolute;
+    right: -13px;
+    top: -1px;
+    width: 20px;
+}
+.aptekauz-kliniki-card__item-time {
+    margin-bottom: 50px;
+}
+.aptekauz-kliniki-card__item-time div {
+    margin-bottom: 5px;
+}
+.aptekauz-kliniki-card__item-time ul {
+    display: block;
+    padding: 0;
+}
+.aptekauz-kliniki-card__item-time ul li {
+    display: block;
+}
+.aptekauz-kliniki-prices {
+    margin-top: 30px;
+}
+.aptekauz-kliniki-prices__title {
+    color: #2e363f;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.aptekauz-kliniki-prices ul {
+    display: block;
+    padding: 0;
+}
+.aptekauz-kliniki-prices ul li {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    padding: 15px 0;
+    color: #2e363f;
+    border-bottom: 1px solid #ccc;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+.aptekauz-kliniki-prices ul li .price {
+    font-weight: bold;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+}
+.aptekauz-kliniki-info {
+    margin: 40px 0;
+}
+.aptekauz-kliniki-info__title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #2e363f;
+}
+.aptekauz-kliniki-info__text {
+    color: #2e363f;
+}
+.aptekauz-kliniki .back-to-klinik {
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    font-size: 16px;
+    background: red;
+    width: 242px;
+    height: 50px;
+    border: 1px solid #c7d3d9;
+    -webkit-box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.07);
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.07);
+    background: #fff;
+    color: #181d21;
+    border-radius: 5px;
+    position: relative;
+    -webkit-transition: .2s all;
+    transition: .2s all;
+}
+.aptekauz-kliniki .back-to-klinik:hover {
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    text-decoration: none;
+}
+.aptekauz-kliniki .back-to-klinik svg {
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    left: 20px;
+}
+.aptekauz-kliniki .show-all {
+    text-align: center;
+    margin-top: 20px;
+}
+.aptekauz-kliniki .show-all a {
+    display: inline-block;
+    background-color: #e5f2f9;
+    color: #0070c0;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1.15px;
+    font-weight: 500;
+    padding: 10px;
+    border-radius: 4px;
+}
+.aptekauz-kliniki .show-all a:hover {
+    background-color: #d1e8f4;
+    text-decoration: none;
+}
+.aptekauz-kliniki .show-more-doctors {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    margin-bottom: 100px;
+}
+.aptekauz-kliniki .show-more-doctors__btn {
+    height: 50px;
+    width: 210px;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    background: #e5f2f9;
+    color: #0070c0;
+    border: 1px solid #0070c0;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+}
+.aptekauz-kliniki .show-more-doctors__btn:hover {
+    background-color: #d0e8f4;
+    text-decoration: none;
+}
+.aptekauz-kliniki .askaron-reviews-new h3 {
+    font-family: 'Open Sans';
+}
+.aptekauz-kliniki .bx-yandex-map,
+.aptekauz-kliniki .bx-yandex-view-map {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: end;
+    -ms-flex-pack: end;
+    justify-content: flex-end;
+    margin: 0;
+}
+@media (max-width: 768.98px) {
+    .aptekauz-kliniki {
+        text-align: left;
+        margin-top: -20px;
+    }
+    .aptekauz-kliniki__main {
+        position: relative;
+        padding-bottom: 100px !important;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+    }
+    .aptekauz-kliniki__main .aptekauz-kliniki__btns {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    }
+    .aptekauz-kliniki__main .aptekauz-kliniki__btns a {
+        width: 100%;
+    }
+    .aptekauz-kliniki__main .aptekauz-kliniki__btns .white {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    .aptekauz-kliniki__main .col-md-12,
+    .aptekauz-kliniki__main .col-md-9,
+    .aptekauz-kliniki__main .col-9 {
+        position: static;
+    }
+    .aptekauz-kliniki h1 {
+        font-size: 25px;
+        line-height: 30px;
+    }
+    .aptekauz-kliniki .fz30 {
+        font-size: 22px;
+        line-height: 26px;
+    }
+    .aptekauz-kliniki__location {
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    }
+    .aptekauz-kliniki__location p {
+        max-width: 80%;
+    }
+    .aptekauz-kliniki__location span {
+        margin-top: 10px;
+    }
+    .aptekauz-kliniki__location-popup {
+        width: 250px;
+    }
+    .aptekauz-kliniki-card-prices {
+        padding-right: 0;
+    }
+    .aptekauz-kliniki-card-prices-title a {
+        font-size: 12px;
+        height: 30px;
+        width: 150px;
+    }
+    .aptekauz-kliniki-card-flex {
+        display: block;
+        margin-top: 30px;
+    }
+    .aptekauz-kliniki-card-flex .back-to-klinik {
+        margin-bottom: 10px;
+        margin-right: 0;
+        width: 100%;
+    }
+    .aptekauz-kliniki-card .nopadding-right {
+        padding-left: 0 !important;
+    }
+    .aptekauz-kliniki-card__item {
+        display: block;
+        padding: 15px;
+    }
+    .aptekauz-kliniki-card__item-left,
+    .aptekauz-kliniki-card__item-right {
+        width: 100%;
+    }
+    .aptekauz-kliniki-card__item-img {
+        width: 90px;
+    }
+    .aptekauz-kliniki-card__item-img img {
+        width: 90px;
+        height: 90px;
+    }
+    .aptekauz-kliniki-card__item-img .ratingblock {
+        font-size: 10px;
+    }
+    .aptekauz-kliniki-card__item-info__pos {
+        font-size: 12px;
+        line-height: 16px;
+    }
+    .aptekauz-kliniki-card__item-info__name {
+        font-size: 20px;
+    }
+    .aptekauz-kliniki-card__item-info__exp {
+        font-size: 14px;
+        line-height: 18px;
+    }
+    .aptekauz-kliniki-card__item-time {
+        margin: 15px 0 20px;
+    }
+    .aptekauz-kliniki-card__item-right .aptekauz-kliniki__btns {
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+    }
+    .aptekauz-kliniki-prices h2 {
+        margin-bottom: 10px !important;
+    }
+    .aptekauz-kliniki .show-more-doctors {
+        margin-bottom: 50px;
+    }
+    .aptekauz-kliniki .show-more-doctors .back-to-klinik svg {
+        left: 10px;
+    }
+    .aptekauz-kliniki .show-more-doctors a {
+        width: 49%;
+    }
+    .yandex-mobi {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 99999;
+        background: rgba(0, 0, 0, 0.75);
+        display: none;
+    }
+    .yandex-mobi .bx-yandex-view-layout {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        -webkit-transform: translate(-50%, -50%);
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* Редизайн блока с ценами на страницах /product/ - вёрстка */
+.medblockline .main-u-list h3 {
+    width: 100%;
+}
+.display-block {
+    display: block !important;
+}
+.display-block .main-u-list {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+}
+.aptekauz-new-price {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+.aptekauz-new-price-head {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 5px;
+    background: #fff;
+    cursor: pointer;
+}
+.aptekauz-new-price-head__left {
+    max-width: 400px;
+}
+.aptekauz-new-price-head__name {
+    font-weight: 600;
+    font-size: 14px;
+    color: #2e363f;
+    margin-bottom: 5px;
+}
+.aptekauz-new-price-head__prod {
+    font-size: 14px;
+    line-height: 18px;
+    font-weight: 500;
+    color: #828ea5;
+    display: -webkit-box;
+    overflow: hidden;
+    max-height: 36px;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 2;
+}
+.aptekauz-new-price-head__right {
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    margin-left: 30px;
+}
+.aptekauz-new-price-head__price {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2e363f;
+    margin-bottom: 10px;
+}
+.aptekauz-new-price-head__btn {
+    font-size: 14px;
+    font-weight: 500;
+    color: #2e363f;
+    background: #abd2e5;
+    padding: 5px 10px;
+    display: inline-block;
+    -webkit-box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+}
+.aptekauz-new-price-head__btn:hover {
+    color: #2e363f;
+    text-decoration: none;
+    -webkit-box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.aptekauz-new-price-accordion {
+    margin-bottom: 20px;
+}
+.aptekauz-new-price-accordion .show-more-prod {
+    margin-top: 20px;
+    display: inline-block;
+    font-size: 20px;
+}
+.aptekauz-new-price-accordion__item {
+    background: #fafafa;
+    border: 1px solid #c8c8c8;
+    margin-bottom: 5px;
+    padding: 15px 20px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+.aptekauz-new-price-accordion__item p {
+    text-align: left;
+}
+.aptekauz-new-price-accordion__item-left {
+    width: 30%;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    margin-right: 10%;
+}
+.aptekauz-new-price-accordion__item-name {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: end;
+    -ms-flex-align: end;
+    align-items: flex-end;
+    margin-bottom: 5px;
+    height: 20px;
+    position: relative;
+}
+.aptekauz-new-price-accordion__item-name span {
+    margin-left: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 16px;
+    border-bottom: 1px dotted transparent;
+    display: block;
+    position: relative;
+    -webkit-transform: translateY(-2px);
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+.aptekauz-new-price-accordion__item-name span::before {
+    position: absolute;
+    content: '•';
+    display: block;
+    -webkit-transform: translateX(-8px);
+    transform: translateX(-8px);
+}
+.aptekauz-new-price-accordion__item-name-popup {
+    font-weight: 500;
+    font-size: 14px;
+    color: #2e363f;
+    padding: 15px;
+    width: 300px;
+    background: #fff;
+    -webkit-box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.16);
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.16);
+    border-radius: 8px;
+    z-index: 3;
+    position: absolute;
+    top: 100%;
+    left: 30px;
+    height: 200px;
+    display: none;
+}
+.aptekauz-new-price-accordion__item-name-popup p {
+    overflow: hidden;
+    height: 100%;
+    width: 100%;
+}
+.aptekauz-new-price-accordion__item-name .aptekauz-new-price-accordion__item-open {
+    color: green;
+    border-color: green;
+}
+.aptekauz-new-price-accordion__item-name .aptekauz-new-price-accordion__item-close {
+    color: red;
+    border-color: red;
+}
+.aptekauz-new-price-accordion__item__name {
+    font-weight: 600;
+    font-size: 16px;
+    color: #2e363f;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 1;
+    display: -webkit-box;
+    overflow: hidden;
+}
+.aptekauz-new-price-accordion__item-address > div {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: end;
+    -ms-flex-align: end;
+    align-items: flex-end;
+    margin-bottom: 10px;
+    height: 28px;
+}
+.aptekauz-new-price-accordion__item-address > div img {
+    width: 20px;
+    margin-right: 10px;
+}
+.aptekauz-new-price-accordion__item-address > div p {
+    font-size: 14px;
+    margin-bottom: 0;
+    line-height: 18px;
+    height: 18px;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 1;
+    display: -webkit-box;
+    overflow: hidden;
+    font-weight: 500;
+    color: #828ea5;
+}
+.aptekauz-new-price-accordion__item-address > p {
+    color: #2e363f;
+    font-size: 14px;
+    line-height: 20px;
+    height: 40px;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 2;
+    display: -webkit-box;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+.aptekauz-new-price-accordion__item-right {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-flex: 1;
+    -ms-flex-positive: 1;
+    flex-grow: 1;
+}
+.aptekauz-new-price-accordion__item-right__price {
+    font-size: 18px;
+    font-weight: 600;
+    color: #2e363f;
+    line-height: 17px;
+    margin-bottom: 17px;
+}
+.aptekauz-new-price-accordion__item-right__wrap {
+    width: 150px;
+}
+.aptekauz-new-price-accordion__item-right__prod {
+    font-size: 14px;
+    line-height: 20px;
+    height: 40px;
+    -webkit-box-orient: vertical;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: 2;
+    display: -webkit-box;
+    overflow: hidden;
+    color: #828ea5;
+}
+.aptekauz-new-price-accordion__item-right__btn {
+    -ms-flex-item-align: center;
+    align-self: center;
+    cursor: pointer;
+    width: 200px;
+    height: 50px;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    border-radius: 3px;
+    background: #0088ca;
+    font-size: 15px !important;
+    font-weight: 400;
+    text-transform: uppercase;
+    display: -webkit-inline-box;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 700;
+    border: none;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+.aptekauz-new-price-accordion__item-right__btn:hover {
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0, #3ab5dc), to(#2897c6));
+    background: linear-gradient(to bottom, #3ab5dc 0, #2897c6 100%);
+    color: #fff;
+    text-decoration: none;
+}
+
+/* New styles for product page */
+.aptekauz-new-prices {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 100%;
+    padding: 0 10px;
+    margin-bottom: 10px;
+}
+
+.aptekauz-new-prices table {
+    width: 100%;
+}
+
+.aptekauz-new-prices tr {
+    border-bottom: 1px solid #ddd;
+}
+
+.aptekauz-new-prices tr:last-child {
+    border-bottom: none;
+}
+
+.aptekauz-new-prices td {
+    /*padding: 15px;*/
+}
+
+.aptekauz-new-price-head__price {
+    margin-bottom: 0;
+}
+
+.aptekauz-new-price-head__avail {
+    font-weight: 400;
+    font-size: 12px;
+    color: #82bb31;
+}
+
+.aptekauz-new-price-head__fav {
+    cursor: pointer;
+    user-select: none;
+    display: inline-block;
+}
+
+.aptekauz-new-price-head__fav.active svg {
+    color: #82bb31;
+    fill: #82bb31;
+}
+
+.aptekauz-fav-popup {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    background: #82bb31;
+    z-index: 200;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 13px;
+    padding: 12px 30px !important;
+    transition: .5s all;
+    transform: translateY(-20px);
+    opacity: 0;
+    visibility: hidden;
+}
+
+.aptekauz-fav-popup.show {
+    opacity: 1;
+    transform: none;
+    visibility: visible;
+}
+
+.aptekauz-fav-popup__close {
+    cursor: pointer;
+    position: absolute;
+    right: 5px;
+    top: 5px;
+}
+
+.aptekauz-fav-popup__close svg {
+    width: 10px;
+}
+
+.aptekauz-fav-popup__text a {
+    float: none;
+    color: #fff;
+    text-decoration: underline;
+    margin-left: 7px;
+}
+
+.aptekauz-new-prices tr td:nth-child(1) {
+    width: 350px;
+}
+@media (max-width: 768px) {
+
+    .aptekauz-new-prices {
+        padding: 0;
+    }
+
+    .aptekauz-new-prices tr {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 20px;
+        align-items: center;
+    }
+
+    .aptekauz-new-prices tr td {
+        display: block;
+        padding: 0;
+    }
+
+   
+    .aptekauz-new-prices tr td:nth-child(1) {
+        width: 80%;
+        order: 1;
+        margin-bottom: 20px;
+    }
+
+    .aptekauz-new-prices tr td:nth-child(2) {
+        width: 55%;
+        order: 3;
+    }
+
+    .aptekauz-new-prices tr td:nth-child(3) {
+        width: 20%;
+        order: 2;
+        margin-bottom: 20px;
+        text-align: right;
+
+    }
+
+    .aptekauz-new-prices tr td:nth-child(4) {
+        width: 45%;
+        order: 4;
+    }
+    /* !--! */
+
+    .display-block .main-u-list {
+        overflow-x: scroll;
+        -ms-flex-wrap: nowrap;
+        flex-wrap: nowrap;
+    }
+    .display-block .main-u-list::-webkit-scrollbar {
+        width: 5px;
+        height: 5px;
+        background-color: #f5f5f5;
+    }
+    .display-block .main-u-list::-webkit-scrollbar-track {
+        -webkit-box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+        box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+        border-radius: 5px;
+        background-color: #f5f5f5;
+    }
+    .display-block .main-u-list::-webkit-scrollbar-thumb {
+        border-radius: 5px;
+        height: 2px;
+        -webkit-box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+        box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+        background-color: #d3d3d3;
+    }
+    .aptekauz-new-price {
+        padding: 0 !important;
+    }
+    .aptekauz-new-price-head {
+        display: block;
+        padding: 15px;
+    }
+    .aptekauz-new-price-head__left {
+        margin-bottom: 20px;
+    }
+    .aptekauz-new-price-head__right {
+        margin-left: 0;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+    }
+    .aptekauz-new-price-head__price {
+        margin-bottom: 0;
+    }
+    .aptekauz-new-price-accordion {
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .aptekauz-new-price-accordion__item {
+        position: relative;
+        padding: 15px 15px 80px;
+        -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+    }
+    .aptekauz-new-price-accordion__item__name {
+        font-size: 15px;
+        -webkit-transform: translateY(3px);
+        transform: translateY(3px);
+    }
+    .aptekauz-new-price-accordion__item-name {
+        height: 17px;
+    }
+    .aptekauz-new-price-accordion__item-name-popup {
+        width: 250px;
+    }
+    .aptekauz-new-price-accordion__item-name span {
+        font-size: 13px;
+    }
+    .aptekauz-new-price-accordion__item-address > p {
+        font-size: 13px;
+        line-height: 16px;
+        height: 16px;
+    }
+    .aptekauz-new-price-accordion__item-address > div p {
+        font-size: 13px;
+    }
+    .aptekauz-new-price-accordion__item-left {
+        -ms-flex-negative: 1;
+        flex-shrink: 1;
+        width: auto;
+        margin-right: 15px;
+    }
+    .aptekauz-new-price-accordion__item-right {
+        -ms-flex-negative: 1;
+        flex-shrink: 1;
+        -webkit-box-flex: 0;
+        -ms-flex-positive: 0;
+        flex-grow: 0;
+        width: 40%;
+    }
+    .aptekauz-new-price-accordion__item-right__price {
+        margin-bottom: 14px;
+    }
+    .aptekauz-new-price-accordion__item-right__prod {
+        font-size: 13px;
+        line-height: 18px;
+        height: 36px;
+    }
+    .aptekauz-new-price-accordion__item-right__btn {
+        position: absolute;
+        bottom: 20px;
+        left: 50%;
+        width: 200px !important;
+        height: 50px !important;
+        -webkit-transform: translateX(-50%);
+        transform: translateX(-50%);
+        margin-bottom: 0 !important;
+    }
+}
+
+/* 27.06.23 */
+h2.h1-style {
+    font-size: 35px !important;
+    margin-bottom: 20px !important;
+    font-weight: normal;
+    margin-top: 5px;
+    color: #2E363F;
+    line-height: 42px
+}
+
+@media (max-width: 768.98px) {
+    .aptekauz-new-price-head__btn {
+        font-size: 13px;
+        padding: 5px;
+    }
+    h2.h1-style {
+        font-size: 25px !important;
+        line-height: 30px !important;
+    }
+
+    .aptekauz-new-prices tr {
+        padding: 10px 0;
+    }
+
+    .aptekauz-new-prices tr td:nth-child(1) {
+        width: calc(100% - 15px);
+        padding-right: 10px;
+        margin-bottom: 0;
+    }
+
+    .aptekauz-new-price-head__fav {
+        margin-right: 0;
+        margin-bottom: 5px;
+    }
+
+
+    .aptekauz-new-price-head__fav svg {
+        opacity: 1;
+    }
+
+    .aptekauz-new-prices tr td:nth-child(2) {
+        order: 2;
+        width: 15px;
+    }
+
+    .aptekauz-new-prices tr td:nth-child(3) {
+        order: 3;
+        width: 100%;
+        margin-bottom: 17px;
+    }
+
+    .aptekauz-new-price-head__avail {
+        width: 100%;
+        padding: 0;
+        text-align: left;
+    }
+
+    .aptekauz-new-prices__price {
+        width: 100%;
+        display: flex;
+        padding: 0;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .aptekauz-new-prices tr td:nth-child(4) {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .aptekauz-new-prices tr td:nth-child(5) {
+        order: 5;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .aptekauz-new-prices tr td:nth-child(6) {
+        order: 6;
+        width: 100%;
+    }
+
+    .aptekauz-new-prices__value img {
+        display: none;
+    }
+
+    .aptekauz-new-prices__price.delivery {
+        width: 100%;
+    }
+
+    .aptekauz-new-prices__price .aptekauz-new-price-head__btn {
+        width: 140px;
+        flex-shrink: 0;
+    }
+}
+
+h1.h2-style {
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 120%;
+    margin-bottom: 20px;
+    color: #706e6c;
+}
+
+.element-organization h1 {
+    font-size: 35px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding-top: 0px;
+}

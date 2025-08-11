@@ -1,0 +1,222 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 11 Aug 2025 06:29:15 at https://apteka.uz/uz/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qiC1%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "uz, en, *" https://apteka.uz/uz/ -%L https://apteka.uz/uz/ -O1 "C:\Veb saytlarim\apteka.uz" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+06:29:16	Error: 	Could not include URL list: https://apteka.uz/uz/
+06:29:25	Warning: 	Moved Permanently for https://apteka.uz/uz/personal/
+06:29:25	Warning: 	File has moved from https://apteka.uz/uz/personal/ to https://apteka.uz/personal/
+06:29:25	Warning: 	Moved Permanently for https://apteka.uz/uz/personal/?register=yes
+06:29:25	Warning: 	File has moved from https://apteka.uz/uz/personal/?register=yes to https://apteka.uz/personal/?register=yes
+06:29:25	Warning: 	Moved Permanently for https://apteka.uz/uz/products/
+06:29:25	Warning: 	File has moved from https://apteka.uz/uz/products/ to https://apteka.uz/uz/products
+06:29:25	Warning: 	Moved Permanently for https://apteka.uz/uz/goods/pishchevye-dobavki-bad/
+06:29:25	Warning: 	File has moved from https://apteka.uz/uz/goods/pishchevye-dobavki-bad/ to https://apteka.uz/uz/goods/pishchevye-dobavki-bad
+06:29:25	Warning: 	Moved Permanently for https://apteka.uz/uz/goods/gigiena-i-kosmetika/
+06:29:25	Warning: 	File has moved from https://apteka.uz/uz/goods/gigiena-i-kosmetika/ to https://apteka.uz/uz/goods/gigiena-i-kosmetika
+06:29:25	Warning: 	Moved Permanently for https://apteka.uz/uz/goods/mat-i-ditya/
+06:29:25	Warning: 	File has moved from https://apteka.uz/uz/goods/mat-i-ditya/ to https://apteka.uz/uz/goods/mat-i-ditya
+06:29:25	Warning: 	Moved Permanently for https://apteka.uz/uz/goods/medtovary/
+06:29:25	Warning: 	File has moved from https://apteka.uz/uz/goods/medtovary/ to https://apteka.uz/uz/goods/medtovary
+06:29:25	Warning: 	Moved Permanently for https://apteka.uz/uz/goods/oborudovanie/
+06:29:25	Warning: 	File has moved from https://apteka.uz/uz/goods/oborudovanie/ to https://apteka.uz/uz/goods/oborudovanie
+06:29:26	Warning: 	Retry after error 500 (Internal Server Error) at link https://apteka.uz/uz/company/melochi-dlya-dushi (from https://apteka.uz/uz/)
+06:29:27	Warning: 	Retry after error 500 (Internal Server Error) at link https://apteka.uz/uz/uz (from https://apteka.uz/uz/)
+06:53:01	Error: 	"Not Found" (404) at link https://apteka.uz/uz/local/templates/main/images/svg/izbrpreparatiicon.svg (from https://apteka.uz/uz/)
+06:56:49	Error: 	Exit requested by shell or user
+06:56:50	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/astsein-200-mg-astsein-forte-600-mg-poroshok-dlya-prigotovleniya-rastvora-dlya-priema-vnutr-600-mg-3
+06:56:50	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/4fd/205_170_1/4fd6c65ed2d8bb9e656c89bec5ebc7d1.png
+06:56:50	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/product/astsein
+06:56:50	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/astsein-200-mg-astsein-forte-600-mg-poroshok-dlya-prigotovleniya-rastvora-dlya-priema-vnutr-200-mg-3
+06:56:50	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/c79/205_170_1/c7926e837d33599ffffa48849dc26c24.png
+06:56:50	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/atsetsezon-poroshok-100-mg-3-g-20sht
+06:56:50	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/365/205_170_1/365d97ac2c49d744c5089f246b7c2dec.png
+06:56:50	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/product/atsetsezon
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/atsetsezon-poroshok-200-mg-3-g-20sht
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/12f/205_170_1/12f36ebba290df06130a4ee430efdb42.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/astsein-poroshok-600-mg-20sht
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/594/205_170_1/594d78eb528030b81c50f4a62820e6d2.PNG
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/astsein-poroshok-200-mg-20sht
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/8ee/205_170_1/8ee6e6af72c8aebac0d7895efc7ace5e.PNG
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/ingamist-rastvor
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/a14/205_170_1/a14ab2c7b63d6febe7a8bc0c33ffd08c.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/product/ingamist
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/atsts-inzhekt-rastvor
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/adc/205_170_1/24qcaxf11q5ec5k3pk3jv5md558e6vry.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/ats-fs-tabletki
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/050/205_170_1/050b3a7ff0fbdce71269513a0f2104a2.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/product/ats-fs
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/asibroks-tabletki
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/31d/205_170_1/31d2e53b30ed530f44444fe51e36de8e.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/atsts-aktiv-0-6-n10-sashe-por-d-priema-vnutr
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/07d/205_170_1/07d2bbae6e565085f181fa5e628eb37a.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/atsts-0-6-n6-pak-3-0-por-d-r-ra-d-priema-vnutr
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/946/205_170_1/946a8cfa7a77c18c082068261a2ad9e6.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/atsts-0-02-ml-100ml-sirop-d-detey
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/5c0/205_170_1/5c0aac012599de5ecaccbb494f8e6ef1.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/atsts-long-600-n10-ship-tabl
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/629/205_170_1/owd97ndxfaexxdwaulr45lj3v4co0m4j.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/53b/250_180_1/53bf660968fb3da19dd5f81a6d29c284.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/company/uz
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/777/777273a37f0de3cda7cbd2c0f1b65a29.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/6bf/6bff8eaca901bf22fd65df5f22452b21.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/lazolvan-tabletki-30-mg-50sht
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/811/145_135_1/811785db3de5761f959fc6d6f1a9d730.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/lazolvan-sirop-detskiy-30-mg-5-ml-100-ml-uz-lazolvan-sirop-30-mg-5-ml-100-ml
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/254/145_135_1/254c47cd63bfb6577e43d92c3c6fc297.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/lazolvan-sirop-15-mg-5-ml-100-ml
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/6b6/145_135_1/6b613ae9a60d32c0d874a3d6bba25bb9.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/enterozhermina-kapsuly
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/350/145_135_1/bih1fy7k2rilhsqc3gy7ixx9kezd5xrj.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/zodak-kapli
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/a32/145_135_1/fld90yla81o0ad6o7k4xlyb89wq90eft.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/company/sanofi/drugs
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/bitrix/components/bitrix/map.yandex.view/templates/.default/script.js
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/bitrix/panel/main/popup.min.css?170376189120774
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/c47/c47e54146c71fdcd2dd3a0293544af5a.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/dcb/dcb9be14d7b6d54d679b4b3df71cd20d.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/karvidil-tabletki-6-25-mg-28sht
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/d65/145_135_1/gsatpufkv9o8uts654fkuhbd018kt118.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/apilak-0-01-n30-tabl-podyazychn
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/2f8/145_135_1/si1p8d0okd2jnujjrq3cico9s50ihvzs.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/viprosal-v-maz-30-g
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/298/145_135_1/cd9krqq1hdoiutx9vi53lhxn8slxea1i.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/kapsikam-50-0-maz
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/13c/145_135_1/unj2qf95l96fcl9m8q04kiwy0sue66ak.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/mildronat-rastvor
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/f1d/145_135_1/h9rbvobmg91mxt52u234irur4tspqso7.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/ipigriks-20mg-n50-tabl
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/be7/145_135_1/ufxm5rhctxbn1r3adjqyvxolevjgt16k.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/company/grindex/drugs
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/499/499724a0a47ebfe927aed4d002d747e4.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/499/200_120_1/499724a0a47ebfe927aed4d002d747e4.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/cde/cde414565255969fd6b78a3927995879.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/cde/200_120_1/cde414565255969fd6b78a3927995879.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/52d/52d29175e9abe0f2e8e955cda2ff0e90.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/52d/200_120_1/52d29175e9abe0f2e8e955cda2ff0e90.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/a58/a58db52b1b7a19392593d673fa216d48.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/a58/200_120_1/a58db52b1b7a19392593d673fa216d48.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/ae6/ae6ec848afc2f94e2be09d5e875d86eb.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/ae6/200_120_1/ae6ec848afc2f94e2be09d5e875d86eb.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/f5a/f5a2e417673f2cea778ca4c434e9e032.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/f5a/200_120_1/f5a2e417673f2cea778ca4c434e9e032.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/008/0088b456ee24648773678b11c9475177.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/008/200_120_1/0088b456ee24648773678b11c9475177.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/864/8641c9314c56f01e4883873dfeb70e79.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/864/200_120_1/8641c9314c56f01e4883873dfeb70e79.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/608/60874e6d08bcd942b64a9597ce1b1089.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/608/200_120_1/60874e6d08bcd942b64a9597ce1b1089.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/a85/a85f3222eb44e81db0599add6d60b7ba.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/a85/200_120_1/a85f3222eb44e81db0599add6d60b7ba.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://img.youtube.com/vi/41922xshCDo/hqdefault.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/btn-play.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://img.youtube.com/vi/rDaZYyjHSOk/hqdefault.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://img.youtube.com/vi/pbKbE_9BlR4/hqdefault.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://img.youtube.com/vi/lVav1u3OvIc/hqdefault.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://img.youtube.com/vi/AAoaAJCraow/hqdefault.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://img.youtube.com/vi/ekQR0Ei0TOI/hqdefault.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://img.youtube.com/vi/ONcqUQSmDYQ/hqdefault.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://img.youtube.com/vi/fT-ywq8T0N0/hqdefault.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://img.youtube.com/vi/9OppohA5jdU/hqdefault.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/127/155_110_1/1275ef2dc950bd35840f573a711c6a37.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/arch/stati/grindeks-eto-dostupnost-preparatov-dlya-patsientov
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/f5f/155_110_1/f5f730d042116d89506d8371bca6f8fe.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/company/grindex/articles
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/bitrix/js/main/pageobject/pageobject.min.js?1601878186570
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/bitrix/js/main/core/core_window.min.js?170376174176326
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/e41/e418f2ca2be8bf327d0169c0a55bb96d.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/ba2/ba2d973c79e3d885b9bad4ed798186ce.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/60d/60d26cff654c34ad79ad7ad688d7ddbf.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/373/3732b8f73d1d33b1f50ae936c83934db.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/4f1/4f15d7b99a94d847f666cfdd30711293.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/194/19456847630b405e6a1f5a87049afc89.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/c73/145_135_1/3y3u7pdtfj9ljqq9avnl10c8c0d1q4qw.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/supradin-immuno-troynoe-deystvie-tabletki-n15
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/99f/145_135_1/4rd2arg9dklw3jlbxb1jll35ddbe1e8b.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/supradin-kids-immuno-pastilki-zhevatelnye-n60
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/9b3/145_135_1/zz13vt8ox6lrt25o7anfekwusu469nh4.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/supradin-kids-immuno-pastilki-zhevatelnye-n30-
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/b89/145_135_1/f0a96c1njq2r5j4tu0qjeokqknjyvu93.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/ac2/145_135_1/rocnig17a7exhbtj4rxn86feubfk0jww.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/7b7/145_135_1/fm70z37vv50uxdeuqm0bcdev30k4e58t.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/company/bayer/drugs
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/5ab/5abfc3f9f277cff80f22e746c801b460.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/5ab/200_120_1/5abfc3f9f277cff80f22e746c801b460.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/632/6321a2e990b943a12aa79eaa60992f5f.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/632/200_120_1/6321a2e990b943a12aa79eaa60992f5f.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/106/106fd13b41331ce382eedc8c6ba88b94.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/106/200_120_1/106fd13b41331ce382eedc8c6ba88b94.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/b4a/b4abd4242e7be5b38be70f21c78e6019.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/b4a/200_120_1/b4abd4242e7be5b38be70f21c78e6019.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/179/179fde577a9f33e62fe2a0e258766827.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/179/200_120_1/179fde577a9f33e62fe2a0e258766827.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/69d/69d5d5eafbf3a4d9ccadfb817802d205.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/69d/200_120_1/69d5d5eafbf3a4d9ccadfb817802d205.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/89c/89cc13097a689263d7157608dca9c3ba.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/89c/200_120_1/89cc13097a689263d7157608dca9c3ba.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/872/87294e91e0ef1f83bf395b69f22e1871.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/872/200_120_1/87294e91e0ef1f83bf395b69f22e1871.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/7c1/7c18df38072bb6ea71dbd981faa37bd9.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/7c1/200_120_1/7c18df38072bb6ea71dbd981faa37bd9.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/ed9/ed9e57f2821f423ab0c54f241b1ebbef.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/ed9/200_120_1/ed9e57f2821f423ab0c54f241b1ebbef.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/55b/55b471d5c7bdd50aed748db35c4b1f47.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/55b/200_120_1/55b471d5c7bdd50aed748db35c4b1f47.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/685/685e767ea3bd6a99559f7f032425db93.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/685/200_120_1/685e767ea3bd6a99559f7f032425db93.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/35c/35cf8c0f49814f6be1f013de3b47657d.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/35c/200_120_1/35cf8c0f49814f6be1f013de3b47657d.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/14c/14caade4b42c446774d8c0905367c418.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/14c/200_120_1/14caade4b42c446774d8c0905367c418.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/3ef/3ef842023ec45ddc0e984e44a2dc8ea5.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/3ef/200_120_1/3ef842023ec45ddc0e984e44a2dc8ea5.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/local/templates/main/images/no_photo_bg.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/8ca/8ca19e6adc5d39b6de488d5f15018c4a.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/groprinosin-tabletki-500-mg-n50
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/0ac/145_135_1/0ac8b5d73ad0efc5b5006646b658887d.png
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/singlon-4
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/80b/145_135_1/80bffffa1f136a9a849ed0fb0e612a3b.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/mertenil-tabletki-20-mg-30sht
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/bb1/145_135_1/bb17e56134d9bd56a62da469aefd0a70.jpeg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/mertenil-tabletki-5-mg-30sht
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/271/145_135_1/27129e42c9036c681f0a8875d2ddc7c9.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/midokalm-tabletki-150-mg-30sht
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/7f6/145_135_1/7f6a9a5e0e9da358a05d2bc5ea7d9119.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/midokalm-tabletki-50-mg-30sht
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/e44/145_135_1/e44adc5384e72557b6e8e8cda0f57ee0.jpg
+06:56:51	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/company/gedeon-richter/drugs
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/1ae/1aea89dfad03ce6842047c999816994c.png
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/9f2/9f2f0d54d5f4a547affa309aa4e5eec8.jpg
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/iblock/9f2/9f2f0d54d5f4a547affa309aa4e5eec8.jpg
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/ursosan-kapsuly-250-mg-n10
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/02e/145_135_1/02e02ed3d7c861038300e77f6c298c8b.jpg
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/ursosan-kapsuly-250-mg-n10
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/monosan-tabletki-40-mg-n30
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/93c/145_135_1/93cc4dfdaec1e1442702bf99c5dd5aa2.jpg
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/monosan-tabletki-40-mg-n30
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/indap-2-5-kapsuly-n30
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/0f6/145_135_1/0f6a747312c833a1401b34e8d60569d7.jpg
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/indap-2-5-kapsuly-n30
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/ranisan-tabletki
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/5fa/145_135_1/5fa985bdbe151f8942b5277aa04d7ecc.jpg
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/ranisan-tabletki
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/rebagit-0-1-n30-tabl-p-plen-obol
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/93b/145_135_1/93be8b90c712c1abf08e137c669517b9.jpg
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/rebagit-0-1-n30-tabl-p-plen-obol
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/tiaprosan-tabletki-po-100-mg-n30
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/upload/resize_cache/iblock/97d/145_135_1/97d1da00441db3b0b13ce1e05fb0af33.jpg
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/offer/tiaprosan-tabletki-po-100-mg-n30
+06:56:52	Warning: 	File not added due to mirror cancel: https://apteka.uz/uz/company/promed-cs-praha/drugs
+06:56:52	Error: 	Exit requested by shell or user
+06:56:52	Error: 	"" (-1) at link https://apteka.uz/uz/company/nika-pharm-ooo (from https://apteka.uz/uz/)
+06:56:52	Error: 	Exit requested by shell or user
+
+HTTrack Website Copier/3.49-2 mirror complete in 27 minutes 38 seconds : 2338 links scanned, 2133 files written (332434332 bytes overall), 1534 files updated [82425090 bytes received at 49713 bytes/sec], 203527122 bytes transferred using HTTP compression in 1049 files, ratio 14%, 90.8 requests per connection
+(6 errors, 201 warnings, 0 messages)
+* * MIRROR ABORTED! * *
+The current temporary cache is required for any update operation and only contains data downloaded during the present aborted session.
+The former cache might contain more complete information; if you do not want to lose that information, you have to restore it and delete the current cache.
+This can easily be done here by erasing the hts-cache/new.* files]
